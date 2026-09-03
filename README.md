@@ -17,11 +17,11 @@
 
 <br/>
 
-### 🕵️‍♂️ Whoami
-- 🛡️ Passionate about **Cybersecurity**, **Penetration Testing**, and **Bug Bounty**.
-- 🔍 Constantly hunting for vulnerabilities to make the web safer.
-- 💻 Exploring new attack vectors and building security tools.
-- 🎯 Currently focusing on: Web Application Security & Network Pentesting.
+###  Whoami
+-  Passionate about **Cybersecurity**, **Penetration Testing**, and **Bug Bounty**.
+-  Constantly hunting for vulnerabilities to make the web safer.
+-  Exploring new attack vectors and building security tools.
+-  Currently focusing on: Web Application Security & Network Pentesting.
 
 <br/>
 
